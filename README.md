@@ -222,6 +222,7 @@
 | Delightful (`delightful`) |
 | Dumplings Delight (`dumplings_delight`) |
 | Ender's Delight (`endersdelight`) |
+| Expanded Delight (`expandeddelight`) |
 | Extra Delight (`extradelight`) |
 | Farmer's Respite (`farmersrespite`) |
 | Farmers Plus (`farmersplus`) |

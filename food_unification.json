@@ -3,6 +3,7 @@
     "matchItems": [
       "chang_sheng_jue:apple_juice",
       "enhancedfarming:apple_juice",
+      "expandeddelight:apple_juice",
       "flavor_immersed_daily:applejuice",
       "flavor_immersed_daily:strawberryjuice",
       "legendarysurvivaloverhaul:apple_juice",
@@ -79,6 +80,7 @@
   {
     "matchItems": [
       "crockpot:asparagus",
+      "expandeddelight:asparagus",
       "pamhc2crops:asparagusitem"
     ],
     "resultItems": "croptopia:asparagus"
@@ -86,6 +88,7 @@
   {
     "matchItems": [
       "crockpot:asparagus_seeds",
+      "expandeddelight:asparagus_seeds",
       "pamhc2crops:asparagusseeditem"
     ],
     "resultItems": "croptopia:asparagus_seed"
@@ -298,6 +301,7 @@
       "craziness_awakened:cheese",
       "divinerpg:cheese",
       "enhancedfarming:cheese",
+      "expandeddelight:cheese_slice",
       "extradelight:cheese",
       "meadow:piece_of_cheese",
       "pamhc2foodcore:cheeseitem",
@@ -351,6 +355,7 @@
   {
     "matchItems": [
       "crockpot:pepper",
+      "expandeddelight:chili_pepper",
       "kaleidoscope_cookery:red_chili",
       "ltc2:pepper_red",
       "muffins_thaidelight:pepper",
@@ -366,6 +371,7 @@
   {
     "matchItems": [
       "crockpot:pepper_seeds",
+      "expandeddelight:chili_pepper_seeds",
       "kaleidoscope_cookery:chili_seed",
       "muffins_thaidelight:pepper_seeds",
       "pamhc2crops:chilipepperseeditem",
@@ -391,6 +397,8 @@
   },
   {
     "matchItems": [
+      "expandeddelight:cinnamon",
+      "expandeddelight:cinnamon_stick",
       "extradelight:cinnamon_stick",
       "festive_delight:cinnamon_sticks",
       "pamhc2trees:cinnamonitem",
@@ -400,6 +408,7 @@
   },
   {
     "matchItems": [
+      "expandeddelight:cinnamon_sapling",
       "extradelight:cinnamon_sapling",
       "pamhc2trees:cinnamon_sapling",
       "productivetrees:cinnamon_sapling"
@@ -490,6 +499,7 @@
   },
   {
     "matchItems": [
+      "expandeddelight:cranberries",
       "fruitsdelight:cranberry",
       "manors_bounty:cranberry",
       "pamhc2crops:cranberryitem"
@@ -498,6 +508,7 @@
   },
   {
     "matchItems": [
+      "expandeddelight:cranberry_juice",
       "pamhc2foodextended:cranberryjuiceitem"
     ],
     "resultItems": "croptopia:cranberry_juice"
@@ -743,6 +754,8 @@
   },
   {
     "matchItems": [
+      "expandeddelight:cheese_sandwich",
+      "expandeddelight:grilled_cheese",
       "extradelight:cheese_sandwich",
       "meadow:cheese_sandwich",
       "pamhc2foodcore:grilledcheeseitem",
@@ -791,6 +804,7 @@
       "bountifulfares:lemon",
       "braziliandelight:lemon",
       "enhancedfarming:lemon",
+      "expandeddelight:lemon",
       "fruitsdelight:lemon",
       "manors_bounty:lemon",
       "breadcraft:lemon",
@@ -968,6 +982,7 @@
   {
     "matchItems": [
       "chang_sheng_jue:peanut",
+      "expandeddelight:peanut",
       "flavor_immersed_daily:peanut",
       "jellyfishing:seanut",
       "pamhc2crops:peanutitem",
@@ -980,6 +995,7 @@
   },
   {
     "matchItems": [
+      "expandeddelight:peanut_butter",
       "flavor_immersed_daily:peanutjam",
       "jellyfishing:seanut_butter",
       "pamhc2foodextended:peanutbutteritem",
@@ -1189,6 +1205,7 @@
       "better_mcdonalds_mod:salt",
       "braziliandelight:salt",
       "enhancedfarming:salt",
+      "expandeddelight:salt",
       "ltc2:salt",
       "pamhc2foodcore:saltitem",
       "pasterdream:salt",
@@ -1287,6 +1304,7 @@
   {
     "matchItems": [
       "argentinas_delight:batata",
+      "expandeddelight:sweet_potato",
       "flavor_immersed_daily:sweetpotato",
       "pamhc2crops:sweetpotatoitem",
       "simplefarming:sweet_potato"
@@ -1780,6 +1798,7 @@
     "matchItems": [
       "bakery:sweetberry_jam",
       "brewinandchewin:sweet_berry_jam",
+      "expandeddelight:sweet_berry_jelly",
       "extradelight:sweet_berry_jam",
       "flavor_immersed_daily:sweetberryjam",
       "refurbished_furniture:sweet_berry_jam",
@@ -1789,6 +1808,7 @@
   },
   {
     "matchItems": [
+      "expandeddelight:sweet_berry_juice",
       "extradelight:sweet_berry_juice",
       "flavor_immersed_daily:sweetberryjuice",
       "toughasnails:sweet_berry_juice",
@@ -1884,6 +1904,7 @@
   },
   {
     "matchItems": [
+      "expandeddelight:cranberry_jelly",
       "fruitsdelight:cranberry_jelly"
     ],
     "resultItems": "pamhc2foodextended:cranberryjellyitem"
