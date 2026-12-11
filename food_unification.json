@@ -201,14 +201,20 @@
   {
     "matchItems": [
       "pamhc2crops:broccoliitem",
-      "pizzacraft:broccoli"
+      "pizzacraft:broccoli",
+      "simplefarming:broccoli",
+      "veggiesdelight:broccoli",
+      "flavor_immersed_daily:broccoil"
     ],
     "resultItems": "croptopia:broccoli"
   },
   {
     "matchItems": [
       "pamhc2crops:broccoliseeditem",
-      "pizzacraft:broccoli_seeds"
+      "pizzacraft:broccoli_seeds",
+      "simplefarming:broccoli_seeds",
+      "veggiesdelight:broccoli_seeds",
+      "flavor_immersed_daily:broccoilseed"
     ],
     "resultItems": "croptopia:broccoli_seed"
   },
@@ -256,14 +262,16 @@
   {
     "matchItems": [
       "flavor_immersed_daily:cauliflower",
-      "pamhc2crops:caulifloweritem"
+      "pamhc2crops:caulifloweritem",
+      "veggiesdelight:cauliflower"
     ],
     "resultItems": "croptopia:cauliflower"
   },
   {
     "matchItems": [
       "flavor_immersed_daily:cauliflower_seed",
-      "pamhc2crops:cauliflowerseeditem"
+      "pamhc2crops:cauliflowerseeditem",
+      "veggiesdelight:cauliflower_seeds"
     ],
     "resultItems": "croptopia:cauliflower_seed"
   },
@@ -547,7 +555,9 @@
       "pamhc2crops:eggplantitem",
       "sakura:eggplant",
       "simplefarming:eggplant",
-      "thermal:eggplant"
+      "thermal:eggplant",
+      "flavor_immersed_daily:aubergine",
+      "kaleidoscope_chinesefood:eggplant"
     ],
     "resultItems": "croptopia:eggplant"
   },
@@ -562,7 +572,8 @@
       "flavor_immersed_daily:aubergineseedblock",
       "pamhc2crops:eggplantseeditem",
       "sakura:eggplant_seeds",
-      "simplefarming:eggplant_seeds"
+      "simplefarming:eggplant_seeds",
+      "kaleidoscope_chinesefood:eggplant_seed"
     ],
     "resultItems": "croptopia:eggplant_seed"
   },
@@ -743,13 +754,15 @@
   },
   {
     "matchItems": [
-      "braziliandelight:collard_greens"
+      "braziliandelight:collard_greens",
+      "pamhc2crops:kaleseeditem"
     ],
     "resultItems": "croptopia:kale"
   },
   {
     "matchItems": [
-      "braziliandelight:collard_greens_seeds"
+      "braziliandelight:collard_greens_seeds",
+      "pamhc2crops:kaleseeditem"
     ],
     "resultItems": "croptopia:kale_seed"
   },
@@ -1321,14 +1334,16 @@
   {
     "matchItems": [
       "pamhc2crops:turnipitem",
-      "simplefarming:turnip"
+      "simplefarming:turnip",
+      "veggiesdelight:turnip"
     ],
     "resultItems": "croptopia:turnip"
   },
   {
     "matchItems": [
       "pamhc2crops:turnipseeditem",
-      "simplefarming:turnip_seeds"
+      "simplefarming:turnip_seeds",
+      "veggiesdelight:turnip_seeds"
     ],
     "resultItems": "croptopia:turnip_seed"
   },
@@ -1553,7 +1568,10 @@
       "sakura:tomato",
       "simplefarming:tomato",
       "thermal:tomato",
-      "breadcraft:tomato"
+      "breadcraft:tomato",
+      "bamboomod:tomato",
+      "mapletreeunofficial:tomato",
+      "jitl:tomato"
     ],
     "resultItems": "farmersdelight:tomato"
   },
@@ -1582,7 +1600,10 @@
       "sakura:tomato_seeds",
       "simplefarming:tomato_seeds",
       "thermal:tomato_seeds",
-      "breadcraft:tomato_seeds"
+      "breadcraft:tomato_seeds",
+      "manors_bounty:tomato_seed",
+      "pamhc2crops:tomatoseeditem"
+
     ],
     "resultItems": "farmersdelight:tomato_seeds"
   },
@@ -2366,5 +2387,23 @@
       "pamhc2trees:walnut_sapling"
     ],
     "resultItems": "croptopia:walnut_sapling"
+  },
+  {
+    "matchItems": [
+      "ramadandelight:chickpea"
+    ],
+    "resultItems": "pamhc2crops:chickpeaitem"
+  },
+    {
+    "matchItems": [
+      "kaleidoscope_twilight:raw_naga_meat"
+    ],
+    "resultItems": "twilightdelight:raw_naga_meat"
+  },
+    {
+    "matchItems": [
+      "kaleidoscope_twilight:cooked_naga_meat"
+    ],
+    "resultItems": "twilightdelight:cooked_naga_meat"
   }
 ]

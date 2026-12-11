@@ -28,7 +28,7 @@
  
 1.  **[农夫乐事 (Farmer's Delight)](https://www.curseforge.com/minecraft/mc-mods/farmers-delight)**：作为基础农业Mod，其物品拥有最高优先级。
 2.  **[作物盛景 (Croptopia)](https://www.curseforge.com/minecraft/mc-mods/croptopia-fabric)**：当“农夫乐事”无对应物品时，选用此Mod的物品。
-3.  **[潘马斯农场2 (Pam's HarvestCraft 2)](https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft-2-food-core)**：当以上两者均无对应物品时，选用此Mod的物品。
+3.  **[潘马斯农场2 (Pam's HarvestCraft 2)](https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft-2-food-core)及其他**：当以上两者均无对应物品时，选用此Mod或农夫乐事附属的物品用于兜底。
 
 如果一个物品在以上三个核心 Mod 中均不存在对应项，**则本模板不会对该物品进行合并**。以此保证兼容性，若希望合并，您需要**手动添加**。
 
