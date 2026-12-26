@@ -1,11 +1,28 @@
 [
   {
     "matchItems": [
+      "croptopia:basil_seed"
+    ],
+    "resultItems": "breadcraft:basil_seeds"
+  },
+  {
+    "matchItems": [
+      "pamhc2trees:almonditem"
+    ],
+    "resultItems": "croptopia:almond"
+  },
+  {
+    "matchItems": [
+      "pamhc2trees:almond_sapling"
+    ],
+    "resultItems": "croptopia:almond_sapling"
+  },
+  {
+    "matchItems": [
       "chang_sheng_jue:apple_juice",
       "enhancedfarming:apple_juice",
       "expandeddelight:apple_juice",
       "flavor_immersed_daily:applejuice",
-      "flavor_immersed_daily:strawberryjuice",
       "legendarysurvivaloverhaul:apple_juice",
       "manors_bounty:apple_juice",
       "manors_bounty:apple_juice_block",
@@ -113,14 +130,14 @@
   {
     "matchItems": [
       "alexsmobs:banana",
+      "breadcraft:banana",
       "chang_sheng_jue:banana",
       "enhancedfarming:banana",
       "manors_bounty:banana",
       "neapolitan:banana",
       "pamhc2trees:bananaitem",
       "productivetrees:banana",
-      "simplefarming:banana",
-      "breadcraft:banana"
+      "simplefarming:banana"
     ],
     "resultItems": "croptopia:banana"
   },
@@ -155,6 +172,12 @@
       "thermal:barley_seeds"
     ],
     "resultItems": "croptopia:barley_seed"
+  },
+  {
+    "matchItems": [
+      "breadcraft:basil"
+    ],
+    "resultItems": "croptopia:basil"
   },
   {
     "matchItems": [
@@ -203,21 +226,21 @@
   },
   {
     "matchItems": [
+      "flavor_immersed_daily:broccoil",
       "pamhc2crops:broccoliitem",
       "pizzacraft:broccoli",
       "simplefarming:broccoli",
-      "veggiesdelight:broccoli",
-      "flavor_immersed_daily:broccoil"
+      "veggiesdelight:broccoli"
     ],
     "resultItems": "croptopia:broccoli"
   },
   {
     "matchItems": [
+      "flavor_immersed_daily:broccoilseed",
       "pamhc2crops:broccoliseeditem",
       "pizzacraft:broccoli_seeds",
       "simplefarming:broccoli_seeds",
-      "veggiesdelight:broccoli_seeds",
-      "flavor_immersed_daily:broccoilseed"
+      "veggiesdelight:broccoli_seeds"
     ],
     "resultItems": "croptopia:broccoli_seed"
   },
@@ -225,6 +248,7 @@
     "matchItems": [
       "bakeries:butter_cube",
       "braziliandelight:butter",
+      "breadcraft:butter",
       "craziness_awakened:butter",
       "extradelight:butter",
       "farm_and_charm:butter",
@@ -232,9 +256,8 @@
       "manors_bounty:butter",
       "minecolonies:butter",
       "pamhc2foodcore:butteritem",
-      "youkaishomecoming:butter",
       "youkaisfeasts:butter",
-      "breadcraft:butter"
+      "youkaishomecoming:butter"
     ],
     "resultItems": "croptopia:butter"
   },
@@ -243,6 +266,13 @@
       "extradelight:buttered_toast"
     ],
     "resultItems": "croptopia:buttered_toast"
+  },
+  {
+    "matchItems": [
+      "miners_delight:tentacles",
+      "oceanic_delight:squid_tentacles"
+    ],
+    "resultItems": "croptopia:calamari"
   },
   {
     "matchItems": [
@@ -261,6 +291,24 @@
       "simplefarming:cantaloupe_seeds"
     ],
     "resultItems": "croptopia:cantaloupe_seed"
+  },
+  {
+    "matchItems": [
+      "fruitsdelight:hamimelon_seeds"
+    ],
+    "resultItems": "croptopia:cantaloupe_seed"
+  },
+  {
+    "matchItems": [
+      "pamhc2trees:cashewitem"
+    ],
+    "resultItems": "croptopia:cashew"
+  },
+  {
+    "matchItems": [
+      "pamhc2trees:cashew_sapling"
+    ],
+    "resultItems": "croptopia:cashew_sapling"
   },
   {
     "matchItems": [
@@ -354,6 +402,7 @@
   },
   {
     "matchItems": [
+      "breadcraft:hot_pepper",
       "crockpot:pepper",
       "expandeddelight:chili_pepper",
       "kaleidoscope_cookery:red_chili",
@@ -363,13 +412,13 @@
       "pizzacraft:pepper",
       "simplefarming:pepper",
       "teastory:chili",
-      "tofucraft:chili",
-      "breadcraft:hot_pepper"
+      "tofucraft:chili"
     ],
     "resultItems": "croptopia:chile_pepper"
   },
   {
     "matchItems": [
+      "breadcraft:hot_pepper_seeds",
       "crockpot:pepper_seeds",
       "expandeddelight:chili_pepper_seeds",
       "kaleidoscope_cookery:chili_seed",
@@ -378,8 +427,7 @@
       "pizzacraft:pepper_seeds",
       "simplefarming:pepper_seeds",
       "teastory:chili_seeds",
-      "tofucraft:seeds_chili",
-      "breadcraft:hot_pepper_seeds"
+      "tofucraft:seeds_chili"
     ],
     "resultItems": "croptopia:chile_pepper_seed"
   },
@@ -394,6 +442,13 @@
       "vanillacookbook:chocolate"
     ],
     "resultItems": "croptopia:chocolate"
+  },
+  {
+    "matchItems": [
+      "neapolitan:chocolate_ice_cream",
+      "vanillacookbook:chocolate_ice_cream"
+    ],
+    "resultItems": "croptopia:chocolate_ice_cream"
   },
   {
     "matchItems": [
@@ -414,6 +469,20 @@
       "productivetrees:cinnamon_sapling"
     ],
     "resultItems": "croptopia:cinnamon_sapling"
+  },
+  {
+    "matchItems": [
+      "beachparty:coconut_open",
+      "pamhc2trees:coconutitem"
+    ],
+    "resultItems": "croptopia:coconut"
+  },
+  {
+    "matchItems": [
+      "beachparty:palm_sprout",
+      "pamhc2trees:coconut_sapling"
+    ],
+    "resultItems": "croptopia:coconut_sapling"
   },
   {
     "matchItems": [
@@ -550,10 +619,34 @@
   },
   {
     "matchItems": [
+      "pamhc2trees:gooseberryitem"
+    ],
+    "resultItems": "croptopia:currant"
+  },
+  {
+    "matchItems": [
+      "pamhc2trees:dateitem"
+    ],
+    "resultItems": "croptopia:date"
+  },
+  {
+    "matchItems": [
+      "pamhc2trees:date_sapling"
+    ],
+    "resultItems": "croptopia:date_sapling"
+  },
+  {
+    "matchItems": [
       "manors_bounty:dragon_fruit",
       "pamhc2trees:dragonfruititem"
     ],
     "resultItems": "croptopia:dragonfruit"
+  },
+  {
+    "matchItems": [
+      "pamhc2trees:dragonfruit_sapling"
+    ],
+    "resultItems": "croptopia:dragonfruit_sapling"
   },
   {
     "matchItems": [
@@ -562,13 +655,13 @@
       "culturaldelights:eggplant",
       "dumplings_delight:eggplant",
       "enhancedfarming:aubergine",
+      "flavor_immersed_daily:aubergine",
+      "kaleidoscope_chinesefood:eggplant",
       "minecolonies:eggplant",
       "pamhc2crops:eggplantitem",
       "sakura:eggplant",
       "simplefarming:eggplant",
-      "thermal:eggplant",
-      "flavor_immersed_daily:aubergine",
-      "kaleidoscope_chinesefood:eggplant"
+      "thermal:eggplant"
     ],
     "resultItems": "croptopia:eggplant"
   },
@@ -581,10 +674,10 @@
       "enhancedfarming:aubergine_seeds",
       "flavor_immersed_daily:aubergineseed",
       "flavor_immersed_daily:aubergineseedblock",
+      "kaleidoscope_chinesefood:eggplant_seed",
       "pamhc2crops:eggplantseeditem",
       "sakura:eggplant_seeds",
-      "simplefarming:eggplant_seeds",
-      "kaleidoscope_chinesefood:eggplant_seed"
+      "simplefarming:eggplant_seeds"
     ],
     "resultItems": "croptopia:eggplant_seed"
   },
@@ -596,12 +689,12 @@
   },
   {
     "matchItems": [
+      "caupona:fig",
       "fruitsdelight:fig",
       "manors_bounty:fig",
       "pamhc2trees:figitem",
       "pasterdream:fig",
-      "productivetrees:fig",
-      "caupona:fig"
+      "productivetrees:fig"
     ],
     "resultItems": "croptopia:fig"
   },
@@ -612,6 +705,13 @@
       "productivetrees:sycamore_fig_sapling"
     ],
     "resultItems": "croptopia:fig_sapling"
+  },
+  {
+    "matchItems": [
+      "casualness_delight:fish_and_chips",
+      "vanillacookbook:fish_and_chips"
+    ],
+    "resultItems": "croptopia:fish_and_chips"
   },
   {
     "matchItems": [
@@ -631,9 +731,22 @@
   },
   {
     "matchItems": [
+      "breadcraft:fries",
+      "sakura:fries"
+    ],
+    "resultItems": "croptopia:french_fries"
+  },
+  {
+    "matchItems": [
       "crabbersdelight:cooked_frog_leg",
       "crockpot:cooked_frog_legs",
       "extrameat:cooked_frog_leg"
+    ],
+    "resultItems": "croptopia:fried_frog_legs"
+  },
+  {
+    "matchItems": [
+      "morecraft:cooked_frog_legs"
     ],
     "resultItems": "croptopia:fried_frog_legs"
   },
@@ -647,14 +760,20 @@
   },
   {
     "matchItems": [
+      "morecraft:raw_frog_legs"
+    ],
+    "resultItems": "croptopia:frog_legs"
+  },
+  {
+    "matchItems": [
       "braziliandelight:garlic",
+      "breadcraft:garlic",
       "crockpot:garlic",
       "dumplings_delight:garlic",
       "enhancedfarming:garlic",
       "manors_bounty:garlic",
       "minecolonies:garlic",
-      "ubesdelight:garlic",
-      "breadcraft:garlic"
+      "ubesdelight:garlic"
     ],
     "resultItems": "croptopia:garlic"
   },
@@ -683,6 +802,12 @@
       "simplefarming:ginger_seeds"
     ],
     "resultItems": "croptopia:ginger_seed"
+  },
+  {
+    "matchItems": [
+      "oceanic_delight:glow_squid_tentacles"
+    ],
+    "resultItems": "croptopia:glowing_calamari"
   },
   {
     "matchItems": [
@@ -728,6 +853,18 @@
   },
   {
     "matchItems": [
+      "pamhc2trees:grapefruititem"
+    ],
+    "resultItems": "croptopia:grapefruit"
+  },
+  {
+    "matchItems": [
+      "pamhc2trees:grapefruit_sapling"
+    ],
+    "resultItems": "croptopia:grapefruit_sapling"
+  },
+  {
+    "matchItems": [
       "flavor_immersed_daily:mungbean_0",
       "gan_delight_reborn:mung_bean"
     ],
@@ -767,6 +904,20 @@
   },
   {
     "matchItems": [
+      "brewery:hops",
+      "growthcraft_cellar:hops"
+    ],
+    "resultItems": "croptopia:hops"
+  },
+  {
+    "matchItems": [
+      "brewery:hops_seeds",
+      "growthcraft_cellar:hops_seeds"
+    ],
+    "resultItems": "croptopia:hops_seed"
+  },
+  {
+    "matchItems": [
       "braziliandelight:collard_greens",
       "pamhc2crops:kaleitem"
     ],
@@ -803,11 +954,11 @@
     "matchItems": [
       "bountifulfares:lemon",
       "braziliandelight:lemon",
+      "breadcraft:lemon",
       "enhancedfarming:lemon",
       "expandeddelight:lemon",
       "fruitsdelight:lemon",
       "manors_bounty:lemon",
-      "breadcraft:lemon",
       "pamhc2trees:lemonitem"
     ],
     "resultItems": "croptopia:lemon"
@@ -850,14 +1001,26 @@
   },
   {
     "matchItems": [
+      "pamhc2trees:limeitem"
+    ],
+    "resultItems": "croptopia:lime"
+  },
+  {
+    "matchItems": [
+      "pamhc2trees:lime_sapling"
+    ],
+    "resultItems": "croptopia:lime_sapling"
+  },
+  {
+    "matchItems": [
       "chang_sheng_jue:mango",
       "enhancedfarming:mango",
       "flavor_immersed_daily:mango",
       "fruitsdelight:mango",
       "manors_bounty:mango",
-      "simplefarming:mango",
       "pamhc2trees:mangoitem",
-      "productivetrees:mango"
+      "productivetrees:mango",
+      "simplefarming:mango"
     ],
     "resultItems": "croptopia:mango"
   },
@@ -884,6 +1047,18 @@
       "chang_sheng_jue:capsule"
     ],
     "resultItems": "croptopia:mustard"
+  },
+  {
+    "matchItems": [
+      "pamhc2trees:nutmegitem"
+    ],
+    "resultItems": "croptopia:nutmeg"
+  },
+  {
+    "matchItems": [
+      "pamhc2trees:nutmeg_sapling"
+    ],
+    "resultItems": "croptopia:nutmeg_sapling"
   },
   {
     "matchItems": [
@@ -934,13 +1109,13 @@
   },
   {
     "matchItems": [
+      "breadcraft:onion_seeds",
       "crockpot:onion_seeds",
       "enhancedfarming:onion_seeds",
       "flavor_immersed_daily:onionseed",
       "pamhc2crops:onionseeditem",
       "sakura:onion_seeds",
-      "simplefarming:onion_seeds",
-      "breadcraft:onion_seeds"
+      "simplefarming:onion_seeds"
     ],
     "resultItems": "croptopia:onion_seed"
   },
@@ -949,10 +1124,10 @@
       "bountifulfares:orange",
       "enhancedfarming:orange",
       "flavor_immersed_daily:orange",
+      "fruitsdelight:orange",
       "pamhc2trees:orangeitem",
       "productivetrees:orange",
-      "simplefarming:orange",
-      "fruitsdelight:orange"
+      "simplefarming:orange"
     ],
     "resultItems": "croptopia:orange"
   },
@@ -962,6 +1137,14 @@
       "flavor_immersed_daily:orangejuice"
     ],
     "resultItems": "croptopia:orange_juice"
+  },
+  {
+    "matchItems": [
+      "fruitfulfun:tangerine_sapling",
+      "fruitsdelight:orange_sapling",
+      "pamhc2trees:orange_sapling"
+    ],
+    "resultItems": "croptopia:orange_sapling"
   },
   {
     "matchItems": [
@@ -981,6 +1164,13 @@
   },
   {
     "matchItems": [
+      "pamhc2trees:peach_sapling"
+    ],
+    "resultItems": "croptopia:peach_sapling"
+  },
+  {
+    "matchItems": [
+      "breadcraft:peanut",
       "chang_sheng_jue:peanut",
       "expandeddelight:peanut",
       "flavor_immersed_daily:peanut",
@@ -988,8 +1178,7 @@
       "pamhc2crops:peanutitem",
       "simplefarming:peanut",
       "thermal:peanut",
-      "vintagedelight:peanut",
-      "breadcraft:peanut"
+      "vintagedelight:peanut"
     ],
     "resultItems": "croptopia:peanut"
   },
@@ -1035,12 +1224,24 @@
       "chang_sheng_jue:pear_sapling",
       "enhancedfarming:pear_sapling",
       "flavor_immersed_daily:pearsapling",
+      "fruitsdelight:pear_sapling",
       "pamhc2trees:pear_sapling",
       "productivetrees:cultivated_pear_sapling",
-      "simplefarming:pear_sapling",
-      "fruitsdelight:pear_sapling"
+      "simplefarming:pear_sapling"
     ],
     "resultItems": "croptopia:pear_sapling"
+  },
+  {
+    "matchItems": [
+      "pamhc2trees:pecanitem"
+    ],
+    "resultItems": "croptopia:pecan"
+  },
+  {
+    "matchItems": [
+      "pamhc2trees:pecan_sapling"
+    ],
+    "resultItems": "croptopia:pecan_sapling"
   },
   {
     "matchItems": [
@@ -1064,6 +1265,12 @@
       "productivetrees:persimmon"
     ],
     "resultItems": "croptopia:persimmon"
+  },
+  {
+    "matchItems": [
+      "pamhc2trees:persimmon_sapling"
+    ],
+    "resultItems": "croptopia:persimmon_sapling"
   },
   {
     "matchItems": [
@@ -1107,6 +1314,12 @@
       "simplefarming:plum"
     ],
     "resultItems": "croptopia:plum"
+  },
+  {
+    "matchItems": [
+      "pamhc2trees:plum_sapling"
+    ],
+    "resultItems": "croptopia:plum_sapling"
   },
   {
     "matchItems": [
@@ -1189,6 +1402,20 @@
   },
   {
     "matchItems": [
+      "pamhc2trees:roastedacornitem",
+      "pamhc2trees:roastedalmonditem",
+      "pamhc2trees:roastedcashewitem",
+      "pamhc2trees:roastedchestnutitem",
+      "pamhc2trees:roastedhazelnutitem",
+      "pamhc2trees:roastedpecanitem",
+      "pamhc2trees:roastedpinenutitem",
+      "pamhc2trees:roastedpistachioitem",
+      "pamhc2trees:roastedwalnutitem"
+    ],
+    "resultItems": "croptopia:roasted_nuts"
+  },
+  {
+    "matchItems": [
       "pamhc2crops:rutabagaitem"
     ],
     "resultItems": "croptopia:rutabaga"
@@ -1206,14 +1433,14 @@
       "braziliandelight:salt",
       "enhancedfarming:salt",
       "expandeddelight:salt",
+      "growthcraft:salt",
       "ltc2:salt",
       "pamhc2foodcore:saltitem",
       "pasterdream:salt",
       "sakura:salt",
       "tofucraft:salt",
       "unusual_delight:salt",
-      "vintagedelight:salt_dust",
-      "growthcraft:salt"
+      "vintagedelight:salt_dust"
     ],
     "resultItems": "croptopia:salt"
   },
@@ -1235,16 +1462,16 @@
   {
     "matchItems": [
       "chang_sheng_jue:soybean",
+      "croptopia:soybean",
+      "croptopia:soybean_seed",
       "gan_delight_reborn:soya_bean",
       "minecolonies:soybean",
       "sakura:soybean",
       "simplefarming:soybean",
+      "simplefarming:soybean_seeds",
       "sushigocrafting:soy_bean",
-      "croptopia:soybean",
-      "croptopia:soybean_seed",
       "youkaisfeasts:soybean",
-      "youkaishomecoming:soybean",
-      "simplefarming:soybean_seeds"
+      "youkaishomecoming:soybean"
     ],
     "resultItems": "croptopia:soybean_seed"
   },
@@ -1274,6 +1501,19 @@
   },
   {
     "matchItems": [
+      "pamhc2trees:starfruit_sapling"
+    ],
+    "resultItems": "croptopia:starfruit_sapling"
+  },
+  {
+    "matchItems": [
+      "youkaisfeasts:steamed_crab",
+      "youkaishomecoming:steamed_crab"
+    ],
+    "resultItems": "croptopia:steamed_crab"
+  },
+  {
+    "matchItems": [
       "craziness_awakened:strawberries",
       "farm_and_charm:strawberry",
       "flavor_immersed_daily:strawberry",
@@ -1287,6 +1527,12 @@
   },
   {
     "matchItems": [
+      "neapolitan:strawberry_ice_cream"
+    ],
+    "resultItems": "croptopia:strawberry_ice_cream"
+  },
+  {
+    "matchItems": [
       "bakery:strawberry_jam",
       "flavor_immersed_daily:strawberryjam",
       "pamhc2foodextended:strawberryjellyitem"
@@ -1296,8 +1542,8 @@
   {
     "matchItems": [
       "farm_and_charm:strawberry_seeds",
-      "thermal:strawberry_seeds",
-      "neapolitan:strawberry_pips"
+      "neapolitan:strawberry_pips",
+      "thermal:strawberry_seeds"
     ],
     "resultItems": "croptopia:strawberry_seed"
   },
@@ -1337,8 +1583,8 @@
       "sakura:tofu",
       "simplefarming:tofu",
       "tofucraft:tofukinu",
-      "youkaishomecoming:tofu",
-      "youkaisfeasts:tofu"
+      "youkaisfeasts:tofu",
+      "youkaishomecoming:tofu"
     ],
     "resultItems": "croptopia:tofu"
   },
@@ -1364,6 +1610,30 @@
       "veggiesdelight:turnip_seeds"
     ],
     "resultItems": "croptopia:turnip_seed"
+  },
+  {
+    "matchItems": [
+      "pamhc2trees:vanillabeanitem"
+    ],
+    "resultItems": "croptopia:vanilla"
+  },
+  {
+    "matchItems": [
+      "neapolitan:vanilla_ice_cream"
+    ],
+    "resultItems": "croptopia:vanilla_ice_cream"
+  },
+  {
+    "matchItems": [
+      "pamhc2trees:walnutitem"
+    ],
+    "resultItems": "croptopia:walnut"
+  },
+  {
+    "matchItems": [
+      "pamhc2trees:walnut_sapling"
+    ],
+    "resultItems": "croptopia:walnut_sapling"
   },
   {
     "matchItems": [
@@ -1476,15 +1746,21 @@
       "flavor_immersed_daily:omelette",
       "flavor_immersed_daily:shelledboiledegg",
       "kaleidoscope_cookery:fried_egg",
+      "morecraft:cooked_egg",
       "mynethersdelight:boiled_egg",
       "pamhc2foodcore:boiledeggitem",
       "pamhc2foodcore:friedeggitem",
       "pasterdream:fried_egg",
       "simplefarming:cooked_egg",
-      "vanillacookbook:cooked_egg",
-      "morecraft:cooked_egg"
+      "vanillacookbook:cooked_egg"
     ],
     "resultItems": "farmersdelight:fried_egg"
+  },
+  {
+    "matchItems": [
+      "sakura:rice_fried"
+    ],
+    "resultItems": "farmersdelight:fried_rice"
   },
   {
     "matchItems": [
@@ -1533,6 +1809,7 @@
   },
   {
     "matchItems": [
+      "breadcraft:onion",
       "crockpot:onion",
       "croptopia:onion",
       "enhancedfarming:onion",
@@ -1543,10 +1820,16 @@
       "pizzacraft:onion",
       "sakura:onion",
       "simplefarming:onion",
-      "thermal:onion",
-      "breadcraft:onion"
+      "thermal:onion"
     ],
     "resultItems": "farmersdelight:onion"
+  },
+  {
+    "matchItems": [
+      "croptopia:pumpkin_soup",
+      "vanillacookbook:pumpkin_soup"
+    ],
+    "resultItems": "farmersdelight:pumpkin_soup"
   },
   {
     "matchItems": [
@@ -1567,7 +1850,9 @@
   {
     "matchItems": [
       "bakeries:tomato",
+      "bamboomod:tomato",
       "better_mcdonalds_mod:tomato",
+      "breadcraft:tomato",
       "ce_foodstuffs:tomato",
       "chang_sheng_jue:tomato",
       "cozy:tomato",
@@ -1578,18 +1863,16 @@
       "enhancedfarming:tomato",
       "farm_and_charm:tomato",
       "flavor_immersed_daily:tomato",
+      "jitl:tomato",
       "journey:tomato",
       "kaleidoscope_cookery:tomato",
+      "mapletreeunofficial:tomato",
       "minecolonies:tomato",
       "pamhc2crops:tomatoitem",
       "pizzacraft:tomato",
       "sakura:tomato",
       "simplefarming:tomato",
-      "thermal:tomato",
-      "breadcraft:tomato",
-      "bamboomod:tomato",
-      "mapletreeunofficial:tomato",
-      "jitl:tomato"
+      "thermal:tomato"
     ],
     "resultItems": "farmersdelight:tomato"
   },
@@ -1605,6 +1888,7 @@
   {
     "matchItems": [
       "better_mcdonalds_mod:tomato_seeds",
+      "breadcraft:tomato_seeds",
       "chang_sheng_jue:tomato_seeds",
       "cozy:tomato_seeds",
       "crockpot:tomato_seeds",
@@ -1614,14 +1898,12 @@
       "flavor_immersed_daily:tomatoseed",
       "journey:tomatoseeds",
       "kaleidoscope_cookery:tomato_seed",
+      "manors_bounty:tomato_seed",
+      "pamhc2crops:tomatoseeditem",
       "pizzacraft:tomato_seeds",
       "sakura:tomato_seeds",
       "simplefarming:tomato_seeds",
-      "thermal:tomato_seeds",
-      "breadcraft:tomato_seeds",
-      "manors_bounty:tomato_seed",
-      "pamhc2crops:tomatoseeditem"
-
+      "thermal:tomato_seeds"
     ],
     "resultItems": "farmersdelight:tomato_seeds"
   },
@@ -1640,6 +1922,12 @@
       "sakura:dough"
     ],
     "resultItems": "farmersdelight:wheat_dough"
+  },
+  {
+    "matchItems": [
+      "croptopia:cantaloupe"
+    ],
+    "resultItems": "fruitsdelight:hamimelon_slice"
   },
   {
     "matchItems": [
@@ -1669,6 +1957,12 @@
       "simplefarming:cassava_seeds"
     ],
     "resultItems": "pamhc2crops:cassavaseeditem"
+  },
+  {
+    "matchItems": [
+      "ramadandelight:chickpea"
+    ],
+    "resultItems": "pamhc2crops:chickpeaitem"
   },
   {
     "matchItems": [
@@ -2114,317 +2408,21 @@
   },
   {
     "matchItems": [
-      "neapolitan:chocolate_ice_cream",
-      "vanillacookbook:chocolate_ice_cream"
+      "kaleidoscope_twilight:cooked_naga_meat"
     ],
-    "resultItems": "croptopia:chocolate_ice_cream"
+    "resultItems": "twilightdelight:cooked_naga_meat"
   },
   {
-    "matchItems": [
-      "neapolitan:strawberry_ice_cream"
-    ],
-    "resultItems": "croptopia:strawberry_ice_cream"
-  },
-  {
-    "matchItems": [
-      "neapolitan:vanilla_ice_cream"
-    ],
-    "resultItems": "croptopia:vanilla_ice_cream"
-  },
-  {
-    "matchItems": [
-      "fruitsdelight:orange_sapling",
-      "fruitfulfun:tangerine_sapling",
-      "pamhc2trees:orange_sapling"
-    ],
-    "resultItems": "croptopia:orange_sapling"
-  },
-  {
-    "matchItems": [
-      "brewery:hops",
-      "growthcraft_cellar:hops"
-    ],
-    "resultItems": "croptopia:hops"
-  },
-  {
-    "matchItems": [
-      "brewery:hops_seeds",
-      "growthcraft_cellar:hops_seeds"
-    ],
-    "resultItems": "croptopia:hops_seed"
-  },
-  {
-    "matchItems": [
-      "croptopia:pumpkin_soup",
-      "vanillacookbook:pumpkin_soup"
-    ],
-    "resultItems": "farmersdelight:pumpkin_soup"
-  },
-  {
-    "matchItems": [
-      "morecraft:raw_frog_legs"
-    ],
-    "resultItems": "croptopia:frog_legs"
-  },
-  {
-    "matchItems": [
-      "morecraft:cooked_frog_legs"
-    ],
-    "resultItems": "croptopia:fried_frog_legs"
-  },
-  {
-    "matchItems": [
-      "miners_delight:tentacles",
-      "oceanic_delight:squid_tentacles"
-    ],
-    "resultItems": "croptopia:calamari"
-  },
-  {
-    "matchItems": [
-      "oceanic_delight:glow_squid_tentacles"
-    ],
-    "resultItems": "croptopia:glowing_calamari"
-  },
-  {
-    "matchItems": [
-      "breadcraft:basil"
-    ],
-    "resultItems": "croptopia:basil"
-  },
-  {
-    "matchItems": [
-      "croptopia:basil_seed"
-    ],
-    "resultItems": "breadcraft:basil_seeds"
-  },
-  {
-    "matchItems": [
-      "beachparty:palm_sprout",
-      "pamhc2trees:coconut_sapling"
-    ],
-    "resultItems": "croptopia:coconut_sapling"
-  },
-  {
-    "matchItems": [
-      "beachparty:coconut_open",
-      "pamhc2trees:coconutitem"
-    ],
-    "resultItems": "croptopia:coconut"
-  },
-  {
-    "matchItems": [
-      "vanillacookbook:fish_and_chips",
-      "casualness_delight:fish_and_chips"
-    ],
-    "resultItems": "croptopia:fish_and_chips"
-  },
-  {
-    "matchItems": [
-      "sakura:fries",
-      "breadcraft:fries"
-    ],
-    "resultItems": "croptopia:french_fries"
-  },
-  {
-    "matchItems": [
-      "sakura:rice_fried"
-    ],
-    "resultItems": "farmersdelight:fried_rice"
-  },
-  {
-    "matchItems": [
-      "youkaishomecoming:crab",
-      "croptopia:crab"
-    ],
-    "resultItems": "youkaisfeasts:crab"
-  },
-  {
-    "matchItems": [
-      "youkaishomecoming:steamed_crab",
-      "youkaisfeasts:steamed_crab"
-    ],
-    "resultItems": "croptopia:steamed_crab"
-  },
-  {
-    "matchItems": [
-      "fruitsdelight:hamimelon_seeds"
-    ],
-    "resultItems": "croptopia:cantaloupe_seed"
-  },
-  {
-    "matchItems": [
-      "croptopia:cantaloupe"
-    ],
-    "resultItems": "fruitsdelight:hamimelon_slice"
-  },
-  {
-    "matchItems": [
-      "pamhc2trees:almonditem"
-    ],
-    "resultItems": "croptopia:almond"
-  },
-  {
-    "matchItems": [
-      "pamhc2trees:almond_sapling"
-    ],
-    "resultItems": "croptopia:almond_sapling"
-  },
-  {
-    "matchItems": [
-      "pamhc2trees:cashewitem"
-    ],
-    "resultItems": "croptopia:cashew"
-  },
-  {
-    "matchItems": [
-      "pamhc2trees:cashew_sapling"
-    ],
-    "resultItems": "croptopia:cashew_sapling"
-  },
-  {
-    "matchItems": [
-      "pamhc2trees:gooseberryitem"
-    ],
-    "resultItems": "croptopia:currant"
-  },
-  {
-    "matchItems": [
-      "pamhc2trees:dateitem"
-    ],
-    "resultItems": "croptopia:date"
-  },
-  {
-    "matchItems": [
-      "pamhc2trees:date_sapling"
-    ],
-    "resultItems": "croptopia:date_sapling"
-  },
-  {
-    "matchItems": [
-      "pamhc2trees:dragonfruit_sapling"
-    ],
-    "resultItems": "croptopia:dragonfruit_sapling"
-  },
-  {
-    "matchItems": [
-      "pamhc2trees:grapefruititem"
-    ],
-    "resultItems": "croptopia:grapefruit"
-  },
-  {
-    "matchItems": [
-      "pamhc2trees:grapefruit_sapling"
-    ],
-    "resultItems": "croptopia:grapefruit_sapling"
-  },
-  {
-    "matchItems": [
-      "pamhc2trees:limeitem"
-    ],
-    "resultItems": "croptopia:lime"
-  },
-  {
-    "matchItems": [
-      "pamhc2trees:lime_sapling"
-    ],
-    "resultItems": "croptopia:lime_sapling"
-  },
-  {
-    "matchItems": [
-      "pamhc2trees:nutmegitem"
-    ],
-    "resultItems": "croptopia:nutmeg"
-  },
-  {
-    "matchItems": [
-      "pamhc2trees:nutmeg_sapling"
-    ],
-    "resultItems": "croptopia:nutmeg_sapling"
-  },
-  {
-    "matchItems": [
-      "pamhc2trees:peach_sapling"
-    ],
-    "resultItems": "croptopia:peach_sapling"
-  },
-  {
-    "matchItems": [
-      "pamhc2trees:pecanitem"
-    ],
-    "resultItems": "croptopia:pecan"
-  },
-  {
-    "matchItems": [
-      "pamhc2trees:pecan_sapling"
-    ],
-    "resultItems": "croptopia:pecan_sapling"
-  },
-  {
-    "matchItems": [
-      "pamhc2trees:persimmon_sapling"
-    ],
-    "resultItems": "croptopia:persimmon_sapling"
-  },
-  {
-    "matchItems": [
-      "pamhc2trees:plum_sapling"
-    ],
-    "resultItems": "croptopia:plum_sapling"
-  },
-  {
-    "matchItems": [
-      "pamhc2trees:roastedacornitem",
-      "pamhc2trees:roastedalmonditem",
-      "pamhc2trees:roastedcashewitem",
-      "pamhc2trees:roastedchestnutitem",
-      "pamhc2trees:roastedhazelnutitem",
-      "pamhc2trees:roastedpecanitem",
-      "pamhc2trees:roastedpinenutitem",
-      "pamhc2trees:roastedpistachioitem",
-      "pamhc2trees:roastedwalnutitem"
-    ],
-    "resultItems": "croptopia:roasted_nuts"
-  },
-  {
-    "matchItems": [
-      "pamhc2trees:starfruit_sapling"
-    ],
-    "resultItems": "croptopia:starfruit_sapling"
-  },
-  {
-    "matchItems": [
-      "pamhc2trees:vanillabeanitem"
-    ],
-    "resultItems": "croptopia:vanilla"
-  },
-  {
-    "matchItems": [
-      "pamhc2trees:walnutitem"
-    ],
-    "resultItems": "croptopia:walnut"
-  },
-  {
-    "matchItems": [
-      "pamhc2trees:walnut_sapling"
-    ],
-    "resultItems": "croptopia:walnut_sapling"
-  },
-  {
-    "matchItems": [
-      "ramadandelight:chickpea"
-    ],
-    "resultItems": "pamhc2crops:chickpeaitem"
-  },
-    {
     "matchItems": [
       "kaleidoscope_twilight:raw_naga_meat"
     ],
     "resultItems": "twilightdelight:raw_naga_meat"
   },
-    {
+  {
     "matchItems": [
-      "kaleidoscope_twilight:cooked_naga_meat"
+      "croptopia:crab",
+      "youkaishomecoming:crab"
     ],
-    "resultItems": "twilightdelight:cooked_naga_meat"
+    "resultItems": "youkaisfeasts:crab"
   }
 ]
